@@ -1,0 +1,150 @@
+<html>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b132b;
+  color: #ffffff;
+}
+
+.page-title {
+  text-align: center;
+  margin: 40px 0;
+}
+.comparison {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+.compare-card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.blue {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.purple {
+  background: linear-gradient( #9333ea, #6b21a8);
+}
+
+.bars {
+  padding: 30px;
+}
+
+.bar {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.bar-left {
+  background: #2563eb;
+  padding: 10px;
+}
+
+.bar-right {
+  background: #9333ea;
+  padding: 10px;
+}
+</style>
+<head>
+<section class="page-title">
+  <h1>Player Comparison</h1>
+  <p>Compare stats between two players</p>
+</section>
+</head>
+
+<body>
+<section class="comparison">
+
+  <div class="compare-card blue">
+    <h2>Lionel Messi</h2>
+    <p>Goals: 894</p>
+    <p>Assists: 400</p>
+    <p>Matches: 1,137</p>
+  </div>
+
+  <div class="compare-card purple">
+    <h2>Cristiano Ronaldo</h2>
+    <p>Goals: 956</p>
+    <p>Assists: 290</p>
+    <p>Matches: 1,300</p>
+  </div>
+
+</section>
+
+<section class="bars">
+  <h3>Messi vs Ronaldo Comparison</h3>
+
+  <p>Goals</p>
+  <div class="bar">
+    <div class="bar-left" style="width:48%">Messi (800)</div>
+    <div class="bar-right" style="width:52%">Ronaldo (830)</div>
+  </div>
+
+  <p>Assists</p>
+  <div class="bar">
+    <div class="bar-left" style="width:60%">Messi (350)</div>
+    <div class="bar-right" style="width:40%">Ronaldo (230)</div>
+  </div>
+
+  <p>Matches</p>
+  <div class="bar">
+    <div class="bar-left" style="width:49%">Messi (1030)</div>
+    <div class="bar-right" style="width:51%">Ronaldo (1100)</div>
+  </div>
+</section>
+
+</section>
+</head>
+
+<body>
+<section class="comparison">
+
+  <div class="compare-card blue">
+    <h2>Kylian Mbappe</h2>
+    <p>Goals: 263 goals</p>
+    <p>Assists: 117</p>
+    <p>Matches: 369</p>
+  </div>
+
+  <div class="compare-card purple">
+    <h2>Erling Haaland</h2>
+    <p>Goals: 190</p>
+    <p>Assists: 38</p>
+    <p>Matches: 236</p>
+  </div>
+
+</section>
+
+<section class="bars">
+  <h3>Mbappe vs Haaland</h3>
+
+  <p style=text-align:center >Goals</p>
+  <div class="bar">
+    <div class="bar-left" style="width:52%">Mbappe (263)</div>
+    <div class="bar-right" style="width:48%">Haaland (190)</div>
+  </div>
+
+  <p>Assists</p>
+  <div class="bar">
+    <div class="bar-left" style="width:75%">Mbappe (117)</div>
+    <div class="bar-right" style="width:25%">Haaland (38)</div>
+  </div>
+
+  <p>Matches</p>
+  <div class="bar">
+    <div class="bar-left" style="width:61%">Mbappe (369)</div>
+    <div class="bar-right" style="width:39%">Haaland (236)</div>
+  </div>
+</section>
+
+
+
+</body>
+</html>
